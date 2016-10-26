@@ -1,23 +1,23 @@
-# Default Config:
-Clearing {
-    CrashMode=false
-    EntityList=[
-        "minecraft:zombie",
-        "minecraft:witch",
-        "minecraft:skeleton",
-        "minecraft:creeper",
-        "minecraft:arrow"
-    ]
-    Interval=60
-    KillAllMonsters=false
-    KillDrops=false
-    ListType=WhiteList
-    PassiveMode=false
-}
-Warning {
-    Enabled=true
-    Message="[ClearMob] Clearing Entities in 1 minute"
-}
+`# Default Config:`
+`Clearing {`
+    `CrashMode=false`
+    `EntityList=[`
+        `"minecraft:zombie",`
+        `"minecraft:witch",`
+        `"minecraft:skeleton",`
+        `"minecraft:creeper",`
+        `"minecraft:arrow"`
+    `]`
+    `Interval=60`
+    `KillAllMonsters=false`
+    `KillDrops=false`
+    `ListType=WhiteList`
+    `PassiveMode=false`
+`}`
+`Warning {`
+    `Enabled=true`
+    `Message="[ClearMob] Clearing Entities in 1 minute"`
+`}`
 
 
 ## Clearing
