@@ -37,10 +37,16 @@ Running /clearmob dump nearby will dump a list of all present entities within 10
 
 **All**
 Running /clearmob dump all will dump a list of all present entities and tile entities to the console. 
+***
+
+### Info Command
+Running /clearmob info hand will display the Entity ID of the item in your main hand. 
+***
 
 ### TPS Command
 Outputs current server tps, along with number of entities loaded and number of chunks. 
+***
 
 ### Reload Command
 Reloads the config. 
-
+***
