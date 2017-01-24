@@ -7,18 +7,18 @@ Parameters Options:
 -items (clearmob.run.items)
 -xp (clearmob.run.xp)
 
->> Entity
+**Entity**
 Running /clearmob run entity will run the clear using the list in the config. 
 Running /clearmob run entity <entityid> will clear only this entity. 
 
->> Tile Entity
+**Tile Entity**
 Running /clearmob run tileentity will run the clear using the list in the config. 
 Running /clearmob run tileentity <entityid> will clear only this entity. 
 
->>Items 
+**Items** 
 Running /clearmob run items will clear all items currently on the ground.
 
->>XP
+**XP**
 Running /clearmob run xp will clear all xp orbs currently on the ground.
 ***
 
