@@ -1,6 +1,6 @@
 ## Commands
-### Run Command
-Takes 1 parameter, a choice between **tileentity** and **entity **. If you select tileentity, it will run a clear of everything in the TileEntityList in the config. if you select entity, it will run a clear of either: Clearing everything on the list (Whitelist mode) or Clearing everything except what is on the list (BlackList Mode). 
+### Run Command  
+
 Parameters Options: 
 -entity (clearmob.run.entity)
 -tileentity (clearmob.run.tileentity)
