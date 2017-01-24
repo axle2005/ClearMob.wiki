@@ -1,7 +1,7 @@
 ## Commands
 ### Run Command  
 
-Parameters Options: 
+Parameters Options:   
 -entity (clearmob.run.entity)  
 -tileentity (clearmob.run.tileentity)  
 -items (clearmob.run.items)  
