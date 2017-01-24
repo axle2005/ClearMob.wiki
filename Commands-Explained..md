@@ -26,6 +26,18 @@ Running /clearmob run xp will clear all xp orbs currently on the ground.
 ### Dump Command
 Takes 1 parameter, a choice between **tileentity** and **entity **. It will dump a list of all loaded entities or tileentities in all loaded worlds, to the console, so that you can use the exact ID it outputs in the config. 
 
+**Entity**  
+Running /clearmob dump entity will dump a list of all present entities to the console. 
+
+**Tile Entity**  
+Running /clearmob dump tileentity will dump a list of all present tile entities to the console. 
+
+**Nearby**   
+Running /clearmob dump nearby will dump a list of all present entities within 10 blocks to the console. 
+
+**All**
+Running /clearmob dump all will dump a list of all present entities and tile entities to the console. 
+
 ### TPS Command
 Outputs current server tps, along with number of entities loaded and number of chunks. 
 
